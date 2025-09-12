@@ -81,6 +81,6 @@ if st.button('Predict Churn'):
     
     st.subheader('Prediction Result')
     if prediction == 0:
-        st.error(f'This customer is likely to CHURN (Probability: {prediction_proba[1]:.2f})')
+        st.error(f'This customer is likely to CHURN (Probability: {prediction_proba[0]:.2f})')
     else:
-        st.success(f'This customer is likely to STAY (Probability: {prediction_proba[0]:.2f})')
+        st.success(f'This customer is likely to STAY (Probability: {prediction_proba[1]:.2f})')
